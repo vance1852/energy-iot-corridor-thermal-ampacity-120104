@@ -1,0 +1,201 @@
+{
+  "grid": {
+    "spanLabels": [
+      "up",
+      "lee"
+    ],
+    "tempMax": 72,
+    "auxCapacity": {
+      "forward": 21,
+      "reverse": 26
+    },
+    "probeTicks": 5,
+    "thermalStep": 3
+  },
+  "conductors": {
+    "up": {
+      "coeff": [
+        0.011,
+        0.014
+      ],
+      "heatRatio": [
+        0.17,
+        0.21
+      ]
+    },
+    "lee": {
+      "coeff": [
+        0.013,
+        0.015
+      ],
+      "heatRatio": [
+        0.21,
+        0.26
+      ]
+    }
+  },
+  "cool": {
+    "up": {
+      "cross": [
+        1.8,
+        2.4
+      ],
+      "aligned": [
+        0.8,
+        1.2
+      ]
+    },
+    "lee": {
+      "cross": [
+        0.6,
+        1.1
+      ],
+      "aligned": [
+        0.4,
+        0.8
+      ]
+    }
+  },
+  "events": [
+    {
+      "device": "desk",
+      "kind": "accepted",
+      "interval": [
+        18,
+        35
+      ],
+      "direction": "forward",
+      "amount": 18,
+      "id": "s2"
+    },
+    {
+      "device": "sag",
+      "kind": "read",
+      "tick": 18,
+      "span": "lee",
+      "sagM": [
+        4.17,
+        4.24
+      ],
+      "rev": 1
+    },
+    {
+      "device": "mast",
+      "kind": "wind",
+      "tick": 22,
+      "orientation": "cross",
+      "windMps": [
+        6,
+        7
+      ]
+    },
+    {
+      "device": "bus",
+      "kind": "applied",
+      "interval": [
+        20,
+        27
+      ],
+      "end": "east",
+      "direction": "forward",
+      "i2": [
+        19,
+        23
+      ]
+    },
+    {
+      "device": "desk",
+      "kind": "offer",
+      "tick": 26,
+      "direction": "reverse",
+      "amount": 24
+    },
+    {
+      "device": "bus",
+      "kind": "applied",
+      "interval": [
+        27,
+        31
+      ],
+      "end": "east",
+      "direction": "forward",
+      "i2": [
+        14,
+        16
+      ]
+    },
+    {
+      "device": "bus",
+      "kind": "applied",
+      "interval": [
+        31,
+        36
+      ],
+      "end": "west",
+      "direction": "reverse",
+      "i2": [
+        16,
+        20
+      ]
+    },
+    {
+      "device": "sensor",
+      "kind": "temp",
+      "tick": 34,
+      "span": "lee",
+      "tempC": [
+        64,
+        69
+      ]
+    },
+    {
+      "device": "weather",
+      "kind": "shadow",
+      "tick": 24,
+      "span": "lee",
+      "orientation": "aligned"
+    },
+    {
+      "device": "desk",
+      "kind": "request",
+      "interval": [
+        36,
+        44
+      ],
+      "direction": "reverse",
+      "amount": 23
+    }
+  ],
+  "sampleOpen": {
+    "tick": 18,
+    "tempC": {
+      "up": [
+        49,
+        56
+      ],
+      "lee": [
+        55,
+        64
+      ]
+    },
+    "auxCommittedReverse": 5,
+    "sagAt20C": [
+      3.55,
+      3.62
+    ]
+  },
+  "trialRating": {
+    "interval": [
+      36,
+      44
+    ],
+    "amountI2Factor": [
+      0.04,
+      0.06
+    ],
+    "solarExtraPerStep": [
+      0,
+      0.6
+    ]
+  }
+}
